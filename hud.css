@@ -1,0 +1,19 @@
+#hud{position:absolute;inset:0;z-index:3;pointer-events:none}
+.hud-top{position:absolute;top:22px;left:25px;right:25px;display:flex;justify-content:space-between;align-items:center}
+.hud-brand{font:900 20px 'Barlow Condensed';letter-spacing:2px;text-shadow:0 2px 8px #000}.hud-brand b{color:var(--cyan)}
+.hud-right{display:flex;gap:12px;align-items:center}.cash-display{font-size:12px;font-weight:800;background:#06131dbb;padding:11px 15px;border:1px solid #ffffff20}
+.hud-button{pointer-events:auto;background:#06131dcc;border:1px solid #ffffff44;color:#fff;padding:12px 16px;font-size:10px;font-weight:900;letter-spacing:1px}
+.speed-panel{position:absolute;right:30px;bottom:28px;width:180px;padding:16px;background:linear-gradient(135deg,#06121dcc,#06121d88);border:1px solid #ffffff25;backdrop-filter:blur(8px)}
+.speed-value{font:900 60px/.8 'Barlow Condensed';text-align:right}.speed-value small{font:800 10px Inter;color:var(--cyan);margin-left:7px}
+.gear{text-align:right;font-size:9px;letter-spacing:2px;color:#9bacbd;margin:10px 0}.gear b{color:#fff;font-size:14px}
+.nitro-wrap{height:5px;background:#ffffff20;overflow:hidden}.nitro-wrap div{height:100%;width:100%;background:linear-gradient(90deg,#00b9ff,#75faff)}
+.nitro-label{display:block;text-align:right;font-size:8px;letter-spacing:2px;color:#8fa0b4;margin-top:6px}
+.mission-hud{position:absolute;top:78px;left:25px;padding:12px 16px;background:#06131dcc;border-left:3px solid var(--cyan);display:grid;gap:5px;min-width:190px}
+.mission-hud b{font-size:10px;letter-spacing:1px}.mission-hud span{font-size:10px;color:#a8b7c8}.mission-hud #mission-timer{color:var(--cyan);font-weight:900}
+.hud-bottom{position:absolute;top:80px;right:25px;display:flex;gap:8px}
+#touch-controls{display:none;position:absolute;inset:0;pointer-events:none}
+.steering{position:absolute;left:18px;bottom:28px;display:flex;gap:10px}.pedals{position:absolute;right:220px;bottom:25px;display:flex;align-items:end;gap:8px}
+#touch-controls button{pointer-events:auto;width:58px;height:58px;border-radius:50%;background:#071723bb;border:1px solid #ffffff66;color:white;font-weight:900;backdrop-filter:blur(8px)}
+#touch-controls .accelerate{width:76px;height:76px;background:#00c8e5dd;color:#00131b}
+#touch-controls .brake{background:#c43c35bb}#touch-controls .nitro{width:52px;height:52px;background:#1266aacc}
+@media(pointer:coarse),(max-width:800px){#touch-controls{display:block}.speed-panel{right:16px;bottom:125px;width:135px}.speed-value{font-size:48px}.pedals{right:165px;bottom:22px}.hud-top{top:12px;left:12px;right:12px}.hud-bottom{top:68px;right:12px}.mission-hud{top:68px;left:12px}}
