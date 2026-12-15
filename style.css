@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--cyan:#00e5ff;--orange:#ff5b35;--bg:#080d16}
+*{box-sizing:border-box}html,body,#game-root{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);font-family:Inter,Arial,sans-serif;color:#fff}
+#game-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.screen{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(90deg,rgba(3,7,13,.9),rgba(3,7,13,.35) 65%,rgba(3,7,13,.2))}
+.hidden{display:none!important}
+.menu-backdrop{position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,8,15,.82),transparent 70%),radial-gradient(ellipse at 75% 45%,rgba(0,155,190,.16),transparent 45%);pointer-events:none}
+.brand{position:absolute;left:9%;top:22%;text-shadow:0 8px 30px #000}
+.brand-kicker,.eyebrow{font-size:11px;letter-spacing:5px;color:var(--cyan);font-weight:800}
+.brand h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(64px,11vw,140px);line-height:.78;letter-spacing:-3px;margin:18px 0}
+.brand h1 span{color:var(--cyan)}.brand p{letter-spacing:7px;font-size:12px;font-weight:700;color:#b9c6d6}
+.menu-actions{position:absolute;left:9%;top:58%;width:min(300px,82vw);display:grid;gap:12px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;touch-action:manipulation}
+.primary-button,.glass-button{height:52px;padding:0 22px;font-weight:900;letter-spacing:2px;font-size:12px;text-align:left;clip-path:polygon(0 0,94% 0,100% 25%,100% 100%,0 100%)}
+.primary-button{background:linear-gradient(100deg,var(--cyan),#008eb8);color:#00131b;box-shadow:0 8px 30px #00cbe533}
+.glass-button{background:#ffffff12;border:1px solid #ffffff33;backdrop-filter:blur(12px)}
+.primary-button:active,.glass-button:active{transform:scale(.98)}
+.menu-footer{position:absolute;bottom:26px;left:9%;font-size:9px;letter-spacing:3px;color:#7e8c9f}
+.panel{width:min(460px,94vw);padding:34px;background:linear-gradient(145deg,rgba(16,28,44,.96),rgba(5,11,19,.96));border:1px solid #ffffff20;box-shadow:0 25px 90px #0009;backdrop-filter:blur(18px)}
+.panel h2{font:900 54px/.9 'Barlow Condensed',Impact,sans-serif;margin:12px 0 10px}
+.muted{color:#9aa9bb;font-size:13px;line-height:1.6}
+.back-button{background:none;color:#9eb0c3;font-weight:800;font-size:11px;letter-spacing:2px;padding:0 0 25px}
+.event-card{display:flex;align-items:center;justify-content:space-between;padding:18px;margin:25px 0;background:#ffffff0c;border:1px solid #ffffff18}
+.event-card strong,.event-card small{display:block}.event-card strong{font-size:13px;letter-spacing:1px}.event-card small{font-size:10px;color:#9aa9bb;margin-top:7px}
+.event-number{font:800 26px 'Barlow Condensed';color:var(--cyan);margin-right:14px}.event-reward{color:#9df5c7;font-size:12px;font-weight:800;white-space:nowrap}
+.car-choice{display:flex;align-items:center;justify-content:space-between;margin:34px 0;padding:22px 12px;background:#ffffff0c}
+.car-choice strong,.car-choice small{display:block;text-align:center}.car-choice strong{font:800 26px 'Barlow Condensed';letter-spacing:2px}.car-choice small{font-size:9px;letter-spacing:2px;color:#8fa0b4;margin-top:7px}
+.arrow-button{width:42px;height:42px;background:#ffffff15;font-size:30px;color:var(--cyan)}
+.garage-panel .primary-button{width:100%}
+.toast{position:absolute;z-index:10;top:18%;left:50%;transform:translateX(-50%);padding:12px 20px;background:#071723;border:1px solid var(--cyan);font-size:12px;font-weight:800;letter-spacing:1px}
+@media(max-width:700px){.brand{top:18%;left:7%}.menu-actions{left:7%;top:55%}.brand h1{font-size:76px}.menu-footer{left:7%}.panel{padding:25px}}
