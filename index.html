@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#080d16">
+  <title>STREET RUSH 3D</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hud.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas"></canvas>
+
+    <section id="main-menu" class="screen">
+      <div class="menu-backdrop"></div>
+      <div class="brand">
+        <div class="brand-kicker">THE CITY IS YOURS</div>
+        <h1>STREET <span>RUSH</span></h1>
+        <p>DRIVE BEYOND LIMITS</p>
+      </div>
+      <div class="menu-actions">
+        <button id="career-button" class="primary-button">CAREER MODE</button>
+        <button id="freeroam-button" class="glass-button">OPEN WORLD</button>
+        <button id="garage-button" class="glass-button">GARAGE</button>
+      </div>
+      <div class="menu-footer">THREE.JS • 3D DRIVING EXPERIENCE</div>
+    </section>
+
+    <section id="career-screen" class="screen hidden">
+      <div class="panel">
+        <button class="back-button" data-back>← BACK</button>
+        <p class="eyebrow">STREET RUSH TOUR</p>
+        <h2>CAREER</h2>
+        <p class="muted">Choose an event and prove yourself on the streets.</p>
+        <div class="event-card">
+          <div><span class="event-number">01</span><strong>COASTLINE SPRINT</strong><small>Reach the finish line before the timer runs out.</small></div>
+          <span class="event-reward">₦2,500</span>
+        </div>
+        <button id="start-career" class="primary-button">START EVENT</button>
+      </div>
+    </section>
+
+    <section id="garage-screen" class="screen hidden">
+      <div class="panel garage-panel">
+        <button class="back-button" data-back>← BACK</button>
+        <p class="eyebrow">YOUR COLLECTION</p>
+        <h2>GARAGE</h2>
+        <div class="car-choice">
+          <button id="prev-car" class="arrow-button">‹</button>
+          <div><strong id="car-name">VORTEX GT</strong><small id="car-spec">SPORT • BALANCED</small></div>
+          <button id="next-car" class="arrow-button">›</button>
+        </div>
+        <button id="select-car" class="primary-button">SELECT CAR</button>
+      </div>
+    </section>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="hud-brand">STREET <b>RUSH</b></div>
+        <div class="hud-right">
+          <div class="cash-display">₦ <span id="cash">5,000</span></div>
+          <button id="pause-button" class="hud-button">Ⅱ</button>
+        </div>
+      </div>
+      <div class="speed-panel">
+        <div class="speed-value"><span id="speed">0</span><small>KM/H</small></div>
+        <div class="gear">GEAR <b id="gear">1</b></div>
+        <div class="nitro-wrap"><div id="nitro-fill"></div></div>
+        <small class="nitro-label">NITRO</small>
+      </div>
+      <div id="mission-hud" class="mission-hud hidden">
+        <b>COASTLINE SPRINT</b>
+        <span id="mission-status">Reach the finish marker</span>
+        <span id="mission-timer">TIME 01:30</span>
+      </div>
+      <div class="hud-bottom">
+        <button id="camera-button" class="hud-button">CAM</button>
+        <button id="reset-button" class="hud-button">RESET</button>
+      </div>
+      <div id="touch-controls">
+        <div class="steering">
+          <button data-control="left">◀</button>
+          <button data-control="right">▶</button>
+        </div>
+        <div class="pedals">
+          <button data-control="brake" class="brake">BRAKE</button>
+          <button data-control="nitro" class="nitro">N₂O</button>
+          <button data-control="accelerate" class="accelerate">GO</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="pause-screen" class="screen hidden">
+      <div class="panel">
+        <p class="eyebrow">TAKE A BREATHER</p><h2>PAUSED</h2>
+        <button id="resume-button" class="primary-button">RESUME</button>
+        <button id="quit-button" class="glass-button">MAIN MENU</button>
+      </div>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
